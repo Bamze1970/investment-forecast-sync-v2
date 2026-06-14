@@ -1,7 +1,7 @@
 window.APP_SYNC_CONFIG = {
   firebase: {
     apiKey: "AIzaSyCcjmxbbX7PXBFpNdmnMbb-syDR4YmSJWU",
-    authDomain: "investment-forecast-sync.firebaseapp.com,
+    authDomain: "investment-forecast-sync.firebaseapp.com",
     projectId: "investment-forecast-sync",
     storageBucket: "investment-forecast-sync.firebasestorage.app",
     messagingSenderId: "1000194711035",
